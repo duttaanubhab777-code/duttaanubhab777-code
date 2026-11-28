@@ -83,7 +83,7 @@ const anubhab = {
 
 | Project | What it is | Stack |
 |---|---|---|
-| 📧 [**Email Sender**](https://github.com/duttaanubhab777-code/Email-Sender/tree/main) · [Live](https://email-sender-wy5o.onrender.com) | Email Sender is my own full-stack contact-form API service — it does what Formspree or Web3Forms does, but I own every line of it. | `React` `Vite` `Node.js` `Express` `MongoDB` `Mongoose` |
+| 📧 [**Email Sender**](https://github.com/duttaanubhab777-code/Email-Sender/tree/main) · [Live](https://email-sender-vercel-receiver-ia14.vercel.app) | Email Sender is my own full-stack contact-form API service — it does what Formspree or Web3Forms does, but I own every line of it. | `React` `Vite` `Node.js` `Express` `MongoDB` `Mongoose` |
 
 ### 🤝 Collaborations (frontend by me · backend by [Arnab Adhikari](https://github.com/arnabadhikari777))
 
@@ -113,11 +113,11 @@ const anubhab = {
 | Repository | About | Language | Last push |
 |---|---|---|---|
 | [**sync**](https://github.com/duttaanubhab777-code/sync) ⭐ 1 | Real time Chat app | `JavaScript` | 2026-11-28 |
+| [**Email-Sender**](https://github.com/duttaanubhab777-code/Email-Sender) ⭐ 1 | It is create for Email sending. | `JavaScript` | 2026-11-28 |
 | [**qurix**](https://github.com/duttaanubhab777-code/qurix) | Qurix a quize app | `JavaScript` | 2026-11-19 |
 | [**QR-Code-Generator**](https://github.com/duttaanubhab777-code/QR-Code-Generator) ⭐ 1 | A fast and versatile QR Code Generator that instantly converts any text or URL into a dow… | `JavaScript` | 2026-11-15 |
 | [**folio-craft**](https://github.com/duttaanubhab777-code/folio-craft) | Portfolio Maker | `JavaScript` | 2026-11-14 |
 | [**Result-Analysis**](https://github.com/duttaanubhab777-code/Result-Analysis) | It is a Result Analysis Calculator build for class 11-12 science stream students only | `CSS` | 2026-11-14 |
-| [**Beyonder-Ai-2.0**](https://github.com/duttaanubhab777-code/Beyonder-Ai-2.0) ⭐ 1 | Student-focused AI learning companion for understanding concepts, solving problems, revis… | `JavaScript` | 2026-11-12 |
 <!-- REPOS:END -->
 
 <img src="assets/divider.svg" width="100%" alt="" />
