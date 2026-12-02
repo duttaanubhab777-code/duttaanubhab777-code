@@ -112,7 +112,7 @@ const anubhab = {
 <!-- REPOS:START -->
 | Repository | About | Language | Last push |
 |---|---|---|---|
-| [**sync**](https://github.com/duttaanubhab777-code/sync) ⭐ 1 | Real time Chat app | `JavaScript` | 2026-11-29 |
+| [**sync**](https://github.com/duttaanubhab777-code/sync) ⭐ 1 | Real time Chat app | `JavaScript` | 2026-12-02 |
 | [**Email-Sender**](https://github.com/duttaanubhab777-code/Email-Sender) ⭐ 1 | It is create for Email sending. | `JavaScript` | 2026-11-29 |
 | [**qurix**](https://github.com/duttaanubhab777-code/qurix) | Qurix a quize app | `JavaScript` | 2026-11-19 |
 | [**QR-Code-Generator**](https://github.com/duttaanubhab777-code/QR-Code-Generator) ⭐ 1 | A fast and versatile QR Code Generator that instantly converts any text or URL into a dow… | `JavaScript` | 2026-11-15 |
