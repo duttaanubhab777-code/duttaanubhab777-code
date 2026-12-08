@@ -112,12 +112,12 @@ const anubhab = {
 <!-- REPOS:START -->
 | Repository | About | Language | Last push |
 |---|---|---|---|
+| [**Tic-Tac-Toe**](https://github.com/duttaanubhab777-code/Tic-Tac-Toe) ⭐ 1 | Tic-Tac-Toe game | `JavaScript` | 2026-12-08 |
+| [**Friendly-Flux**](https://github.com/duttaanubhab777-code/Friendly-Flux) ⭐ 1 | For students | `JavaScript` | 2026-12-08 |
 | [**qurix**](https://github.com/duttaanubhab777-code/qurix) | Qurix a quize app | `JavaScript` | 2026-12-07 |
 | [**Email-Sender**](https://github.com/duttaanubhab777-code/Email-Sender) ⭐ 1 | It is create for Email sending. | `JavaScript` | 2026-12-06 |
 | [**sync**](https://github.com/duttaanubhab777-code/sync) ⭐ 1 | Real time Chat app | `JavaScript` | 2026-12-06 |
 | [**Beyonder-Ai-2.0**](https://github.com/duttaanubhab777-code/Beyonder-Ai-2.0) ⭐ 1 | Student-focused AI learning companion for understanding concepts, solving problems, revis… | `JavaScript` | 2026-12-03 |
-| [**QR-Code-Generator**](https://github.com/duttaanubhab777-code/QR-Code-Generator) ⭐ 1 | A fast and versatile QR Code Generator that instantly converts any text or URL into a dow… | `JavaScript` | 2026-11-15 |
-| [**folio-craft**](https://github.com/duttaanubhab777-code/folio-craft) | Portfolio Maker | `JavaScript` | 2026-11-14 |
 <!-- REPOS:END -->
 
 <img src="assets/divider.svg" width="100%" alt="" />
