@@ -112,9 +112,9 @@ const anubhab = {
 <!-- REPOS:START -->
 | Repository | About | Language | Last push |
 |---|---|---|---|
+| [**qurix**](https://github.com/duttaanubhab777-code/qurix) | Qurix a quize app   Practice Smarter, Score Better | `JavaScript` | 2026-12-11 |
+| [**Email-Sender**](https://github.com/duttaanubhab777-code/Email-Sender) ⭐ 1 | It is create for Email sending. | `JavaScript` | 2026-12-11 |
 | [**sync**](https://github.com/duttaanubhab777-code/sync) ⭐ 1 | Real time Chat app | `JavaScript` | 2026-12-10 |
-| [**Email-Sender**](https://github.com/duttaanubhab777-code/Email-Sender) ⭐ 1 | It is create for Email sending. | `JavaScript` | 2026-12-10 |
-| [**qurix**](https://github.com/duttaanubhab777-code/qurix) | Qurix a quize app   Practice Smarter, Score Better | `JavaScript` | 2026-12-10 |
 | [**SitePulse**](https://github.com/duttaanubhab777-code/SitePulse) | Analytics | — | 2026-12-10 |
 | [**Beyonder-Ai-2.0**](https://github.com/duttaanubhab777-code/Beyonder-Ai-2.0) ⭐ 1 | Student-focused AI learning companion for understanding concepts, solving problems, revis… | `JavaScript` | 2026-12-09 |
 | [**Tic-Tac-Toe**](https://github.com/duttaanubhab777-code/Tic-Tac-Toe) ⭐ 1 | Tic-Tac-Toe game | `JavaScript` | 2026-12-08 |
