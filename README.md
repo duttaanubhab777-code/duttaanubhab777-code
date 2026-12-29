@@ -112,7 +112,7 @@ const anubhab = {
 <!-- REPOS:START -->
 | Repository | About | Language | Last push |
 |---|---|---|---|
-| [**qurix**](https://github.com/duttaanubhab777-code/qurix) ⭐ 1 | Qurix a quize app   Practice Smarter, Score Better | `JavaScript` | 2026-12-28 |
+| [**qurix**](https://github.com/duttaanubhab777-code/qurix) ⭐ 1 | Qurix a quize app   Practice Smarter, Score Better | `JavaScript` | 2026-12-29 |
 | [**Email-Sender**](https://github.com/duttaanubhab777-code/Email-Sender) ⭐ 1 | It is create for Email sending. | `JavaScript` | 2026-12-22 |
 | [**sync**](https://github.com/duttaanubhab777-code/sync) ⭐ 1 | Real time Chat app | `JavaScript` | 2026-12-22 |
 | [**SitePulse**](https://github.com/duttaanubhab777-code/SitePulse) | Analytics | — | 2026-12-10 |
